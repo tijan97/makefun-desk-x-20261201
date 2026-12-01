@@ -1,0 +1,7 @@
+__pycache__/
+out/
+out2/
+desk.mp4
+frame-*.png
+media-generation-*.webp
+media-generation-*.json
